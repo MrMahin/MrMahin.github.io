@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Your Name · PhD Student in GIS</title>
-<meta name="description" content="Academic website of Your Name, PhD student in GIS researching urban resilience to natural extreme events.">
+<title>Mahin Rahman · PhD Student in GIS</title>
+<meta name="description" content="Academic website of Mahin Rahman, PhD student in GIS researching urban resilience to natural extreme events.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -41,7 +41,7 @@ h2{font-size:2rem;margin:48px 0 8px}
 .hero h1{font-size:clamp(2.4rem,6vw,3.6rem);letter-spacing:-.01em}
 .role{font-size:1.1rem;color:var(--accent);margin:8px 0 18px;font-weight:500}
 .hero p{max-width:56ch}
-.photo{width:220px;height:220px;border-radius:50%;background:var(--accent-soft);border:1px solid var(--line);object-fit:cover;display:grid;place-items:center;color:var(--muted);font-size:.85rem;text-align:center}
+.photo{width:220px;height:220px;border-radius:50%;background:var(--accent-soft);border:1px solid var(--line);object-fit:cover;object-position:50% 20%;display:grid;place-items:center;color:var(--muted);font-size:.85rem;text-align:center}
 .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
 .btn{display:inline-block;padding:8px 16px;border:1px solid var(--line);border-radius:6px;text-decoration:none;font-weight:500;font-size:.92rem;color:var(--ink);background:var(--paper)}
 .btn:hover{border-color:var(--accent);color:var(--accent)}
@@ -79,6 +79,27 @@ ul.plain li:last-child{border:0}
 .tags span{font-size:.75rem;padding:2px 8px;border-radius:4px;border:1px solid var(--line);color:var(--muted)}
 .card .l{display:flex;gap:14px;font-size:.88rem}
 
+.grid{grid-template-columns:1fr}
+.card{flex-direction:row}
+.card .img{flex:0 0 300px;aspect-ratio:4/3;align-self:flex-start}
+.card h4{font:600 1rem var(--serif);margin:16px 0 4px}
+.card .small{font-size:.85rem}
+ul.plain.small li{padding:4px 0;font-size:.92rem;color:var(--muted)}
+details.more{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+details.more summary{cursor:pointer;font-weight:600;color:var(--accent);list-style:none}
+details.more summary::-webkit-details-marker{display:none}
+details.more summary::before{content:"+ "}
+details.more[open] summary::before{content:"\2212  "}
+details.more p{margin:6px 0}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin-top:8px;align-items:start}
+.figs figure{margin:0}
+.figs img{width:100%;height:auto;display:block;border:1px solid var(--line);border-radius:6px;background:#fff}
+.figs figcaption{font-size:.82rem;color:var(--muted);margin-top:4px}
+.card .img.full{aspect-ratio:auto}
+.card .img.full img{height:auto;object-fit:contain}
+.grid[hidden]{display:none}
+@media (max-width:720px){.card{flex-direction:column}.card .img{flex:none;width:100%;aspect-ratio:16/9;align-self:auto}}
+
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
 footer div{max-width:960px;margin:auto;padding:20px 24px}
 @media (max-width:720px){
@@ -90,7 +111,7 @@ footer div{max-width:960px;margin:auto;padding:20px 24px}
 </head>
 <body>
 <header class="site"><div class="bar">
-  <a class="brand" href="#home">Your Name</a>
+  <a class="brand" href="#home">Mahin Rahman</a>
   <nav aria-label="Main">
     <a href="#home">About</a>
     <a href="#publications">Publications</a>
@@ -105,16 +126,16 @@ footer div{max-width:960px;margin:auto;padding:20px 24px}
   <div class="hero">
     <svg id="contours" aria-hidden="true" preserveAspectRatio="xMidYMid slice"></svg>
     <div>
-      <h1>Your Name</h1>
-      <div class="role">PhD Candidate, Geographic Information Science</div>
-      <p>I am a PhD student in the Department of [Department] at [University]. My research examines urban resilience in the face of natural extreme events such as floods, heatwaves, wildfires, and storms. I combine spatial analysis, remote sensing, and machine learning to understand how cities are exposed, how they recover, and how planning can reduce risk. I am advised by [Advisor Name].</p>
+      <h1>Mahin Rahman</h1>
+      <div class="role">PhD Student, Geographic Information Science</div>
+      <p>I am a PhD student in the School of Geographical Sciences and Urban Planning(SGSUP)  at Arizona State University. My research examines urban resilience in the face of natural extreme events such as floods, heatwaves, and storms. I combine spatial analysis, remote sensing, and machine learning to understand how cities are exposed, how they recover, and how planning can reduce risk.</p>
       <div class="links">
         <a class="btn primary" href="#publications">Publications</a>
         <a class="btn" href="#projects">Projects</a>
         <a class="btn" href="assets/cv.pdf">Download CV</a>
       </div>
     </div>
-    <img class="photo" src="assets/photo.jpg" alt="Portrait of Your Name" onerror="this.removeAttribute('src');this.outerHTML='<div class=&quot;photo&quot;>Add assets/photo.jpg</div>'">
+    <img class="photo" src="assets/photo.jpeg" alt="Portrait of Mahin Rahman" onerror="this.removeAttribute('src');this.outerHTML='<div class=&quot;photo&quot;>Add assets/photo.jpg</div>'">
   </div>
 
   <div class="cols">
@@ -130,7 +151,7 @@ footer div{max-width:960px;margin:auto;padding:20px 24px}
 <!-- PUBLICATIONS -->
 <section id="publications" class="view">
   <h2>Publications</h2>
-  <p class="lede">Peer-reviewed articles, conference papers, and other work. Full list on <a href="https://scholar.google.com/">Google Scholar</a>.</p>
+  <p class="lede">Peer-reviewed articles, conference papers, and other work. Full list on <a href="https://scholar.google.com/citations?user=CWa-2XsAAAAJ&hl=en&oi=ao">Google Scholar</a>.</p>
   <div class="filters" id="pubFilters" role="group" aria-label="Filter publications"></div>
   <div id="pubList"></div>
 </section>
@@ -138,9 +159,10 @@ footer div{max-width:960px;margin:auto;padding:20px 24px}
 <!-- PROJECTS -->
 <section id="projects" class="view">
   <h2>Research &amp; Projects</h2>
-  <p class="lede">Selected research projects, tools, and maps.</p>
-  <div class="filters" id="projFilters" role="group" aria-label="Filter projects"></div>
+  <p class="lede">Selected research projects, dashboards, and maps.</p>
+  <div class="filters" id="projTabs" role="tablist"></div>
   <div class="grid" id="projGrid"></div>
+  <div class="grid" id="dashGrid" hidden></div>
 </section>
 
 <!-- CONTACT -->
@@ -151,45 +173,195 @@ footer div{max-width:960px;margin:auto;padding:20px 24px}
 </section>
 </main>
 
-<footer><div>© <span id="yr"></span> Your Name. Last updated December 2026.</div></footer>
+<footer><div>© <span id="yr"></span> Mahin Rahman. Last updated December 2026.</div></footer>
 
 <script>
 /* =====================================================
    EDIT THIS BLOCK ONLY — everything on the site comes from here
    ===================================================== */
 const SITE = {
-  interests: ["Urban resilience and disaster recovery","Flood, heat, and extreme-event risk mapping","Social vulnerability and equity in hazard exposure","Remote sensing and GeoAI for damage assessment","Climate adaptation and urban planning"],
+  interests: ["Urban Climate & Resilience","Climate Adaptation", "Natural Extreme Events","Spatial Data Science", "Urban Vegetation"],
   education: [
-    {when:"2023–present", text:"PhD, Geographic Information Science — University Name"},
-    {when:"2021", text:"MSc, Geoinformatics — University Name"},
-    {when:"2019", text:"BSc, Geography — University Name"}
+    {when:"2026–present", text:"PhD, Geographic Information Science — Arizona State University"},
+    {when:"2024-2026", text:"Master of Urban and Environmental Planning — Arizona State University"},
+    {when:"2019-2024", text:"Bachelor of Urban and Regional Planning — Khulna University of Engineering and Technology"}
   ],
-  skills: ["Python, R, SQL, JavaScript","ArcGIS Pro, QGIS, Google Earth Engine","Hydrologic and flood modeling (HEC-RAS, etc.)","GeoPandas, PostGIS, Leaflet, Mapbox"],
+  skills: ["Python, R, SQL, JavaScript","ArcGIS Pro, Web GIS, ArcGIS Online, QGIS, Google Earth Engine","WRF-Urban, ENVIMET","GeoPandas, PostGIS, Leaflet, Mapbox"],
   news: [
-    {when:"Dec 2026", text:"Paper accepted at [Journal Name]."},
-    {when:"Oct 2026", text:"Presented at [Conference] in [City]."},
-    {when:"Aug 2026", text:"Started a research visit at [Institution]."}
+    {when:"Nov 2026", text:"Paper accepted at Environmental Sciences Europe."},
+    {when:"Oct 2026", text:"Paper published at GEO: Geography and Environment"},
+    {when:"Aug 2026", text:"Started PhD in GIS at ASU."},
+    {when:"July 2026", text:"Graduated with MUEP from ASU"},
+    {when:"April 2026", text:"Awarded with Presdential Graduate Assistantship Fellowship, SGSUP Gold Star Award and John F. Lounsbury Student Travel Fellowship"}
   ],
   contact: [
-    {label:"Email", text:"you@university.edu", href:"mailto:you@university.edu"},
-    {label:"Google Scholar", text:"Profile", href:"https://scholar.google.com/"},
-    {label:"GitHub", text:"github.com/your-username", href:"https://github.com/your-username"},
-    {label:"LinkedIn", text:"Profile", href:"https://www.linkedin.com/"},
-    {label:"ORCID", text:"0000-0000-0000-0000", href:"https://orcid.org/"},
-    {label:"Office", text:"Building, Room, University, City"}
+    {label:"Email", text:"mrahm132@asu.edu", href:"mailto:mrahm132@asu.edu"},
+    {label:"Google Scholar", text:"Profile", href:"https://scholar.google.com/citations?user=CWa-2XsAAAAJ&hl=en&oi=ao"},
+    {label:"GitHub", text:"github.com/MrMahin", href:"https://github.com/MrMahin"},
+    {label:"LinkedIn", text:"Profile", href:"https://www.linkedin.com/in/mahin-rahman-007/"},
+    {label:"ORCID", text:"0000-0002-5884-2855", href:"https://orcid.org/0000-0002-5884-2855"},
+    {label:"Office", text:"Lattie F. Coor Hall, Room 5665, Arizona State University, Tempe, AZ"}
   ],
   // type: "Journal" | "Conference" | "Preprint" | "Thesis" — wrap your own name in ** ** to bold it
   publications: [
-    {year:2026, type:"Journal", title:"Measuring neighborhood-level resilience to extreme flooding in [City]", authors:"**Your Name**, Co-Author A, Advisor B", venue:"Journal Name, 12(3), 100–120", links:{DOI:"https://doi.org/", PDF:"assets/paper1.pdf", Code:"https://github.com/"}},
-    {year:2026, type:"Conference", title:"Mapping post-disaster recovery with satellite time series", authors:"Co-Author A, **Your Name**", venue:"Proceedings of the Conference Name", note:"Best paper award", links:{PDF:"assets/paper2.pdf"}},
-    {year:2025, type:"Preprint", title:"Social vulnerability and heat exposure across U.S. cities", authors:"**Your Name**, Co-Author C", venue:"EarthArXiv", links:{Preprint:"https://eartharxiv.org/"}}
+    {year:2026, type:"Journal", title:"Heat Susceptibility Mapping Across Khulna District, Bangladesh: Development and Analysis of a Comprehensive Heat Vulnerability Index and Delineating Intervention Areas", authors:"**Mahin Rahman**, Tasnia Haque, Tanmoy Chakraborty", venue:"GEO: Geography and Environment, 13(2), e70107", links:{DOI:"https://doi.org/10.1002/geo2.70107", PDF:"assets/paper1.pdf"}},
+    {year:2026, type:"Journal", title:"Advanced deep learning and ensemble methods for urban heat stress prediction in arid metropolitan environments of Riyadh", authors:"Hamad Ahmed Altuwaijri, Abdulla Al Kafy **Mahin Rahman**", venue:"Theoretical and Applied Climatology, 157, 59", links:{DOI:"https://doi.org/10.1007/s10462-023-10466-8", PDF:"assets/paper2.pdf"}},
+    {year:2025, type:"Journal", title:"Assessing Pedestrian Road Crossing Behavior and Risks Using Multicriteria Decision‐Making Models: Implications for Sustainable and Resilient Cities", authors:"Md Abdul Fattah, Md Mahedi Hasan, Md Mehedi Hasan, Tajkia Jahan Rakhi, **Mahin Rahman**, Fariha Mustafa, Syed Riad Morshed", venue:"Complexity, 2025, Article 5540261", links:{DOI:"https://doi.org/10.1155/cplx/5540261", PDF:"assets/paper3.pdf"}},
+    {year:2023, type:"Journal", title:"Environmental and economic benefits of CNG conversion on three-wheelers in a developing city, Khulna, Bangladesh", authors:"Md Abdul Fattah, Md Athar Istiaqe, Avrodip Biswas, **Mahin Rahman**, Syed Riad Morshed, Tanmoy Chakraborty", venue:"Transportation Engineering, 13, 100199", links:{DOI:"https://doi.org/10.1016/j.treng.2023.100199", PDF:"assets/paper4.pdf"}},
+    {year:2024, type:"Conference", title:"CARBON CONSEQUENCES OF DEFORESTATION IN KHAGRACHHARI OF CHITTAGONG HILL TRACTS: A GIS AND REMOTE SENSING APPROACH", authors:"**Mahin Rahman**, Tasnia Haque, Tajkia Jahan Rakhi, Al Hossain Rafi, Samiha Islam Oishi", venue:"7th International Conference on Civil Engineering for Sustainable Development (ICCESD 2024), KUET, Khulna, Bangladesh", links:{PDF:"assets/paper5.pdf"}}
+    
   ],
   // image is optional, e.g. "assets/project1.jpg"
-  projects: [
-    {title:"Urban Flood Resilience Index", category:"Research", image:"", desc:"A composite index of exposure, sensitivity, and adaptive capacity to compare how neighborhoods withstand and recover from flood events.", tags:["Resilience","Flood risk","Python"], links:{Paper:"#publications", Code:"https://github.com/"}},
-    {title:"Extreme Heat & Vulnerability Map", category:"Tools & Maps", image:"", desc:"An interactive web map overlaying land surface temperature with social vulnerability to show who is most exposed during heatwaves.", tags:["Leaflet","Remote sensing","JavaScript"], links:{Demo:"https://example.com", Code:"https://github.com/"}},
-    {title:"Post-Disaster Recovery Tracker", category:"Research", image:"", desc:"Satellite-based analysis of how quickly built-up areas and nighttime lights recover after hurricanes and floods.", tags:["Satellite imagery","Google Earth Engine","Recovery"], links:{Code:"https://github.com/"}}
+      projects: [
+    {
+      title:"Multifunctional Urban Vegetation Planning for Stormwater and Extreme Heat",
+      desc:"Decision-support tools that help communities plan urban vegetation more strategically to reduce stormwater and extreme heat hazards in Phoenix, Boulder and Detroit. Includes my AGU 2025 poster on how the choice of indicators changes spatial priorities in Phoenix.",
+      image:"assets/agu-indicator-maps.jpg",
+      tags:["Urban vegetation","Stormwater","Extreme heat","Decision support","Phoenix","Boulder","Detroit"],
+      links:{Poster:"assets/agu2025-poster.pdf"},
+      about:[
+        "This project develops decision-support tools that help communities plan urban vegetation more strategically to address two of the biggest environmental challenges cities face: stormwater management and extreme heat. The work covers three U.S. cities: Phoenix, Arizona; Boulder, Colorado; and Detroit, Michigan.",
+        "I am part of the research team, and my master’s thesis at Arizona State University is part of this project. It builds on my earlier heat vulnerability research by asking where urban vegetation can do the most good."
+      ],
+      sections:[
+        {
+          heading:"AGU 2025 poster: spatial planning of urban vegetation in Phoenix",
+          text:"Presented at the AGU Fall Meeting 2025 (poster GH43C-0732, 18 December 2025) by Mahin Rahman, Sara Meerow, Consolata Macharia, Olga Wilhelmi, Cenlin He, Aaron Flores, Thomas Hopson, Aubrey Dugger and Jennifer Boehnert. Title: “Spatial Planning of Urban Vegetation: A Sensitivity Analysis of Prioritization Indicators in Phoenix, Arizona.”",
+          bullets:[
+            "Question: how sensitive are spatial priorities for urban vegetation to the indicators a city chooses to plan with?",
+            "Approach: compared 17 indicators of heat hazard, flood hazard, social vulnerability and vegetation context across Phoenix census tracts, using correlations, z-score anomaly counts, a composite score and the coefficient of variation."
+          ]
+        },
+        {
+          heading:"What the poster found",
+          bullets:[
+            "Some indicators move together closely, such as the mean and maximum HUMID temperature indicators (r = 0.99), and the Arizona social vulnerability index and heat vulnerability index (r = 0.80).",
+            "Flood measures were nearly independent of the heat indicators (r about −0.23 to 0.06), so flood and heat priorities often point to different places.",
+            "Heat exposure and social vulnerability drove a category-balanced composite the most (Spearman ρ = 0.91 and 0.89), followed by vegetation (0.84) and flood (0.56).",
+            "Even so, spatial priorities for vegetation differ substantially depending on which indicators are used, so indicator selection matters for planning.",
+            "Tracts that score high on many indicators at once are concentrated in southern Phoenix, especially along the central-south corridor, and the composite score points to broader central and southern Phoenix as areas facing several stressors at once."
+          ],
+          figures:[
+            {src:"assets/agu-indicator-maps.jpg", caption:"The 17 indicators mapped by census tract (heat exposure, flood hazard, social vulnerability and vegetation)."},
+            {src:"assets/agu-categories.jpg", caption:"Category maps: (a) heat hazard, (b) flood hazard, (c) social vulnerability, (d) vegetation."},
+            {src:"assets/agu-correlation.png", caption:"Spearman correlations among the 17 indicators."},
+            {src:"assets/agu-zscore-composite.jpg", caption:"Identifying high-priority tracts: (a) z-score anomaly count and (b) composite score."},
+            {src:"assets/agu-cv.jpg", caption:"Coefficient of variation across indicators. Darker tracts show stronger agreement among indicators, lighter tracts show more disagreement."}
+          ]
+        }
+      ],
+      team:[
+        "Sara Meerow (Principal Investigator), Director of the Planning for Urban Resilience Lab and Associate Professor, Arizona State University",
+        "Olga Wilhelmi, Senior Scientist, NSF National Center for Atmospheric Research (NSF NCAR)",
+        "Cenlin He, Scientist VI, NSF NCAR",
+        "Thomas Hopson, Scientist V, NSF NCAR",
+        "Aubrey Dugger, Project Manager III, NSF NCAR",
+        "Jennifer Boehnert, Senior GIS Coordinator, NSF NCAR",
+        "Consolata Macharia, PhD Student, Arizona State University",
+        "Aaron Flores, School of Geographical Sciences and Urban Planning, Arizona State University",
+        "Julius Addai, PhD Student, University of Delaware"
+      ],
+      funding:[
+        "NSF NCAR Early Career Faculty Innovator Program, Cooperative Agreement No. 1852977 (PI: Sara Meerow).",
+        "The AGU poster also acknowledges support from the U.S. Department of Energy, Office of Science, Office of Biological and Environmental Research, Urban Integrated Field Laboratories research activity (award DE-SC0023520), and from NSF NCAR, a major facility sponsored by the U.S. National Science Foundation under Cooperative Agreement No. 1852977."
+      ]
+    },
+    {
+      title:"Heat Vulnerability Mapping and Intervention Priorities in Khulna District, Bangladesh",
+      desc:"Undergraduate thesis at Khulna University of Engineering and Technology: a heat vulnerability index that combines exposure, sensitivity and adaptive capacity, then turns it into priorities for green infrastructure. Published in Geo: Geography and Environment (2026).",
+      image:"assets/khulna-fig4-hvi.jpg",
+      imageFit:"full",
+      tags:["Heat vulnerability","PCA","Local Moran’s I","Getis-Ord Gi*","Landsat 8","Python","ArcGIS"],
+      links:{Paper:"https://doi.org/10.1002/geo2.70107", PDF:"assets/paper1.pdf"},
+      about:[
+        "My undergraduate thesis builds a heat vulnerability index (HVI) from 19 indicators of exposure, sensitivity and adaptive capacity, then uses spatial statistics to turn the index into priorities for green infrastructure. It is where my interest in urban heat and vegetation began."
+      ],
+      sections:[
+        {
+          heading:"Method",
+          text:"The index combines 19 indicators weighted with principal component analysis. Satellite imagery (Landsat 8 and MODIS) and census data were processed with ArcGIS and Python, and Local Moran’s I and Getis-Ord Gi* hotspot analysis moved the work from mapping vulnerability to prioritizing vegetation patches."
+        },
+        {
+          heading:"Key findings",
+          bullets:[
+            "Khalishpur, Daulatpur, Khan Jahan Ali, Phultala and Dighalia were the most heat-vulnerable upazilas, while Dumuria, Batiaghata, Paikgaccha and Koyra were the least.",
+            "The High and Very High vulnerability classes each cover only about 5% of the district’s land, but they are home to about 12% and 22% of its population.",
+            "Sensitivity (age, poverty, disability and related factors) had the strongest relationship with the index (R² = 0.88).",
+            "Hotspot analysis of vegetation patches pointed to Terokhada (29%), Dighalia (25%) and Phultala (22%) as having the largest shares of high-priority patches for green infrastructure."
+          ]
+        },
+        {
+          heading:"Selected figures",
+          text:"Figures from Rahman, Haque and Chakraborty (2026), published open access under a Creative Commons Attribution license.",
+          figures:[
+            {src:"assets/khulna-fig4-hvi.jpg", caption:"Exposure, sensitivity, adaptive capacity and the resulting HVI by upazila."},
+            {src:"assets/khulna-fig3-heat.jpg", caption:"Land surface temperature and air temperature across Khulna District."},
+            {src:"assets/khulna-fig6-clusters.jpg", caption:"High-high and low-low clusters of heat vulnerability (Local Moran’s I)."},
+            {src:"assets/khulna-fig7-hotspots.jpg", caption:"Hot and cold spots of vegetation patches for green infrastructure priority (Getis-Ord Gi*)."}
+          ]
+        }
+      ]
+    },
+        {
+      title:"Mapping Vegetation Persistence and Seasonal Greenness in Phoenix, Arizona",
+      desc:"Uses Sentinel-2 imagery from 2016 to 2025 and Google Earth Engine to separate persistently green vegetation from seasonal, rain-driven greening across the City of Phoenix. Developed for a graduate remote sensing and imagery analysis course at Arizona State University.",
+      image:"assets/pvp-persistence.jpg",
+      imageFit:"full",
+      tags:["Sentinel-2","NDVI","NDMI","Google Earth Engine","Phoenix","Remote sensing"],
+      links:{Poster:"assets/phoenix-vegetation-persistence-poster.pdf", Code:"https://github.com/MrMahin/Phoenix-Vegetation-Persistence"},
+      about:[
+        "Phoenix combines managed urban vegetation with native Sonoran Desert vegetation, so seasonal greenness patterns differ a lot across the city. Knowing where vegetation exists is not enough: how long it stays green also matters for heat exposure, climate resilience and urban planning."
+      ],
+      sections:[
+        {
+          heading:"Research question",
+          text:"Where in Phoenix is vegetation persistently green versus seasonally or transiently green from 2016 to 2025, and how do NDVI and NDMI patterns distinguish maintained vegetation from rain-driven greening?"
+        },
+        {
+          heading:"Method",
+          bullets:[
+            "Data: Sentinel-2 MSI Level-2A surface reflectance (2016–2025) for the City of Phoenix, with cloud filtering and masking in Google Earth Engine.",
+            "NDVI (10 m) for greenness and NDMI (20 m) for vegetation moisture, summarized as median composites for March, June, August and October.",
+            "Persistence: pixels with NDVI above 0.20 in 0 of 4 months are persistently low, in 1–2 months seasonal, and in 3–4 months persistently green.",
+            "Change: October NDVI in 2016 compared with 2025, classed as decrease (below −0.10), relatively stable, or increase (above +0.10)."
+          ]
+        },
+        {
+          heading:"Key findings",
+          bullets:[
+            "NDVI and NDMI fell into summer, reached their lowest levels around July, and rose again through fall and winter, so a single-date image can misrepresent long-term greenness.",
+            "Persistent greenness was concentrated in developed parts of Phoenix, while northern and peripheral desert areas were more seasonal, consistent with differences between maintained and rain-responsive vegetation.",
+            "October NDVI was generally higher in 2025 than in 2016, especially across northern Phoenix. Most central urban areas were stable, with local decreases mainly in scattered urban and southwestern areas.",
+            "NDVI and NDMI cannot confirm whether vegetation is irrigated. Future work could add precipitation and irrigation data."
+          ],
+          figures:[
+            {src:"assets/pvp-persistence.jpg", caption:"Vegetation persistence across Phoenix, 2016–2025 (frequency of NDVI > 0.20 across four seasonal composites)."},
+            {src:"assets/pvp-seasonal.jpg", caption:"Seasonal NDVI and NDMI patterns using March, June, August and October median composites."},
+            {src:"assets/pvp-monthly.jpg", caption:"Mean monthly NDVI and NDMI across Phoenix, 2016–2025."},
+            {src:"assets/pvp-change.jpg", caption:"October NDVI in 2016 and 2025, and the resulting NDVI change."}
+          ]
+        }
+      ]
+    }
+  ],
+    dashboards: [
+    {
+      title:"ASU Gap Map",
+      desc:"A public web map for students who have a gap between two classes. You enter where you are, your next class and when it starts, and it lists the events on ASU’s Tempe campus that you can walk to in that gap and still make your next class, with coffee and food on the way. Python scripts prepare the events, buildings and walking times ahead of time, and the page does the rest in the browser. I am a collaborator on this project.",
+      image:"assets/gapmap-cover.jpg",
+      tags:["Web GIS","Walking times","OpenStreetMap","Python","JavaScript"],
+      links:{"Try the app":"https://yiwenmo.github.io/ASU_gap_map/web/gap.html", "About":"https://yiwenmo.github.io/ASU_gap_map/", "Code":"https://github.com/yiwenmo/ASU_gap_map"}
+    },
+    {
+      title:"Detroit Green Infrastructure Participatory Mapping Dashboard",
+      desc:"This dashboard presents the outcomes of a participatory mapping workshop on green infrastructure projects in Detroit. The mapped points are locations and ideas contributed by workshop participants, shown alongside census tracts and the City of Detroit boundary. It serves as a visual record of community input and helps identify spatial patterns, priorities and opportunities for green infrastructure planning across the city.",
+      note:"This work was supported by funding from the EU NATURESCAPES project and the NSF NCAR Early Career Faculty Innovator Program.",
+      image:"assets/detroit-dashboard-cover.jpg",
+      tags:["Participatory mapping","Green infrastructure","Detroit","ArcGIS"],
+      links:{"Open dashboard":"https://asu.maps.arcgis.com/apps/mapviewer/index.html?webmap=32741e673cf6401a9d6ceb56fa269a2e"}
+    }
   ]
+ 
 };
 /* ===================================================== */
 
@@ -226,14 +398,52 @@ function renderPubs(type='All'){
 }
 filters($('pubFilters'),[...new Set(SITE.publications.map(p=>p.type))],renderPubs);renderPubs();
 // Projects
-function renderProjects(cat='All'){
-  $('projGrid').innerHTML=SITE.projects.filter(p=>cat==='All'||p.category===cat).map(p=>`
-  <article class="card"><div class="img">${p.image?`<img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy">`:'Add a figure or map'}</div>
-  <div class="body"><h3>${esc(p.title)}</h3><p>${esc(p.desc)}</p>
-  <div class="tags">${p.tags.map(t=>`<span>${esc(t)}</span>`).join('')}</div>
-  <div class="l">${linkHtml(p.links)}</div></div></article>`).join('');
+function renderProjects(){
+  const list=a=>`<ul class="plain small">${a.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`;
+  const figs=a=>`<div class="figs">${a.map(f=>`<figure><a href="${esc(f.src)}" target="_blank" rel="noopener"><img src="${esc(f.src)}" alt="${esc(f.caption)}" loading="lazy"></a><figcaption>${esc(f.caption)}</figcaption></figure>`).join('')}</div>`;
+  const part=s=>`<h4>${esc(s.heading)}</h4>${s.text?`<p>${esc(s.text)}</p>`:''}${s.bullets?list(s.bullets):''}${s.figures?figs(s.figures):''}`;
+  $('projGrid').innerHTML=SITE.projects.map(p=>{
+    const hasMore=p.about||p.sections||p.team||p.funding;
+    return `<article class="card">
+      ${p.image?`<div class="img${p.imageFit==='full'?' full':''}"><img src="${esc(p.image)}" alt="${esc(p.title)}" loading="lazy"></div>`:''}
+      <div class="body">
+        <h3>${esc(p.title)}</h3>
+        <p>${esc(p.desc)}</p>
+        <div class="tags">${(p.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+        <div class="l">${linkHtml(p.links)}</div>
+        ${hasMore?`<details class="more"><summary>Project details</summary>
+          ${(p.about||[]).map(t=>`<p>${esc(t)}</p>`).join('')}
+          ${(p.sections||[]).map(part).join('')}
+          ${p.team?`<h4>Team</h4>${list(p.team)}`:''}
+          ${p.funding?`<h4>Funding</h4>${list(p.funding)}`:''}
+        </details>`:''}
+      </div></article>`;
+  }).join('');
 }
-filters($('projFilters'),[...new Set(SITE.projects.map(p=>p.category))],renderProjects);renderProjects();
+renderProjects();
+function renderDashboards(){
+  $('dashGrid').innerHTML=SITE.dashboards.map(d=>`
+  <article class="card">
+    ${d.image?`<div class="img"><img src="${esc(d.image)}" alt="${esc(d.title)}" loading="lazy"></div>`:''}
+    <div class="body">
+      <h3>${esc(d.title)}</h3>
+      <p>${esc(d.desc)}</p>
+      ${d.note?`<p class="small">${esc(d.note)}</p>`:''}
+      <div class="tags">${(d.tags||[]).map(t=>`<span>${esc(t)}</span>`).join('')}</div>
+      <div class="l">${linkHtml(d.links)}</div>
+    </div></article>`).join('');
+}
+renderDashboards();
+(function(){
+  const el=$('projTabs'),names=['Research & projects','Dashboards & maps'];
+  el.innerHTML=names.map((n,i)=>`<button class="chip" aria-pressed="${i===0}" data-i="${i}">${esc(n)}</button>`).join('');
+  el.onclick=e=>{
+    const b=e.target.closest('button');if(!b)return;
+    el.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+    $('projGrid').hidden=b.dataset.i!=='0';
+    $('dashGrid').hidden=b.dataset.i!=='1';
+  };
+})();
 
 // Topographic contour background
 (function(){
